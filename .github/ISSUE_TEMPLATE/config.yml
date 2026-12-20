@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a Bug on Discord
+    url: https://discord.gg/n5KePMKzWY
+    about: All Windows and macOS bug reports are tracked in our Discord Bug Reporting channel. Include your OS, app version, GPU/driver, and steps to reproduce.
+  - name: Request a Feature on Discord
+    url: https://discord.gg/XUM4jmD6sU
+    about: Share ideas for new effects, controllers, workflows, or platform improvements in Discord Feature Requests.
+  - name: Get Setup & Technical Support on Discord
+    url: https://discord.gg/W2pgKbDHva
+    about: Ask questions about displays, projection mapping, audio input, MIDI/OSC, Spout2, Syphon, or NDI in Discord Support.
+  - name: Join the Ultimate VJ Facebook Group
+    url: https://www.facebook.com/groups/2548783355626629
+    about: Share stage rigs, show photos, shader looks, and follow release updates with other VJs.
