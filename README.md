@@ -108,7 +108,7 @@ GPU compute DXV3, Hap / Hap Q / Hap Alpha, ProRes, D3D11VA H.264 / HEVC / AV1, G
 
 ### Output Manager Pro
 
-Multi-display slices, 4-corner perspective, polygon slices (3–32 vertices), smooth Bézier curves, 24×24 curved mesh warp, soft-edge projector blending, and Art-Net 4 LED (`UDP 6454`).
+Multi-display slices, 4-corner perspective, polygon slices (3–32 vertices), smooth Bézier curves, 24×24 curved mesh warp, soft-edge projector blending, and Art-Net 4 LED (`UDP 6454`). Route the mix to mapped displays, Spout2, or NDI 6.
 
 ### Routing, audio, and control
 
@@ -122,16 +122,6 @@ Multi-display slices, 4-corner perspective, polygon slices (3–32 vertices), sm
 ### Recording and sets
 
 Hardware H.264/HEVC `.mp4` with optional 48 kHz stereo AAC audio, plus ProRes `.mov`. Save portable cross-platform `.uvj` sets.
-
-## Live stage and multi-display outputs
-
-<p align="center">
-  <img src="assets/uvj-venue-install.png" width="100%" alt="Live club and bar LED wall installation running Ultimate VJ across multiple screens">
-</p>
-
-<p align="center"><sub>Live multi-screen club and bar LED wall installation running Ultimate VJ.</sub></p>
-
-Map independent displays from Output Manager Pro, warp and blend projectors, drive Art-Net 4 LED fixtures, and share the mix locally with Spout2 or over the network with NDI 6.
 
 ## RenderWave, built in
 
